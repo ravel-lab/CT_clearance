@@ -1,0 +1,2 @@
+ran mgCST2 on local with following command:
+Rscript classify_mgCST_centroid_parallel_V2.R data_2.txt VIRG02 mgCST-classifier-master 4

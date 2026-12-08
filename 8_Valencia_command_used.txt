@@ -1,0 +1,2 @@
+ran VALENCIA for metagenomes with following command:
+python3 ./Valencia_v1.2.py -ref VALENCIA2_CST_centroids_19Aug2024.csv -i ct_clear_ra_042125_revised4CST.csv -o ct_clear_cst_042125 -p ct_clear_cst_042125 -mg
