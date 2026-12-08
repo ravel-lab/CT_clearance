@@ -62,10 +62,7 @@ library(ggh4x)
 
 
 
-base <- read.delim("~/Documents/Mine CT clearance/Writing first epi paper/Code/dbGaP materials/UPDATED MATERIALS 082626/AFTER RESTRICT/CT_CLEAR_subject_phenotypes_baseline_DS.txt", header = T, sep = '\t')
-counts <- read.delim("~/Documents/Mine CT clearance/Writing first epi paper/Code/dbGaP materials/UPDATED MATERIALS 082626/AFTER RESTRICT/CT_CLEAR_VIRGO2_taxa_count_table.txt", header = T, sep = '\t')
-ra <- read.delim("~/Documents/Mine CT clearance/Writing first epi paper/Code/dbGaP materials/TEST RA DATASET FOR FINISHING CODE.txt", header = T, sep = '\t')
-vary <- read.delim("~/Documents/Mine CT clearance/Writing first epi paper/Code/dbGaP materials/UPDATED MATERIALS 082626/AFTER RESTRICT/CT_CLEAR_subject_phenotypes_time_varying_DS.txt", header = T, sep = '\t')
+
 
 
 #####################################
